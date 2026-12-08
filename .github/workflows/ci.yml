@@ -25,10 +25,10 @@ jobs:
         working-directory: examples/electron
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "lts/*"
 
@@ -62,7 +62,7 @@ jobs:
           test -f "${{ steps.codesign.outputs.signed-artifact-path }}"
 
       - name: Upload signed artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: ElectronExample-signed
           path: ${{ steps.codesign.outputs.signed-artifact-path }}
@@ -79,7 +79,7 @@ jobs:
         working-directory: examples/c-binary
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Build unsigned app
         run: make
@@ -101,7 +101,7 @@ jobs:
           test -f "${{ steps.codesign.outputs.signed-artifact-path }}"
 
       - name: Upload signed artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: CExample-signed
           path: ${{ steps.codesign.outputs.signed-artifact-path }}
@@ -118,7 +118,7 @@ jobs:
         working-directory: examples/dmg
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Build unsigned app and DMG
         run: make
@@ -142,13 +142,13 @@ jobs:
           test -f "${{ steps.codesign.outputs.signed-dmg-path }}"
 
       - name: Upload signed DMG
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: DMGExample-signed-dmg
           path: ${{ steps.codesign.outputs.signed-dmg-path }}
 
       - name: Upload signed app
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: DMGExample-signed-app
           path: ${{ steps.codesign.outputs.signed-artifact-path }}
@@ -165,7 +165,7 @@ jobs:
         working-directory: examples/xcode
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Build unsigned app
         run: |
@@ -193,7 +193,7 @@ jobs:
           test -f "${{ steps.codesign.outputs.signed-artifact-path }}"
 
       - name: Upload signed artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: SwiftUIExample-signed
           path: ${{ steps.codesign.outputs.signed-artifact-path }}
