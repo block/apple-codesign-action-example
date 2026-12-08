@@ -46,7 +46,7 @@ jobs:
 
       - name: Codesign and Notarize
         id: codesign
-        uses: block/apple-codesign-action@v1.1.0
+        uses: block/apple-codesign-action@b7b5d37c9a7c4b2e47ec8d095002efebd66ab8dd # v1.1.1
         with:
           osx-codesign-role: ${{ secrets.OSX_CODESIGN_ROLE }}
           codesign-s3-bucket: ${{ secrets.CODESIGN_S3_BUCKET }}
@@ -86,7 +86,7 @@ jobs:
 
       - name: Codesign and Notarize
         id: codesign
-        uses: block/apple-codesign-action@v1.1.0
+        uses: block/apple-codesign-action@b7b5d37c9a7c4b2e47ec8d095002efebd66ab8dd # v1.1.1
         with:
           osx-codesign-role: ${{ secrets.OSX_CODESIGN_ROLE }}
           codesign-s3-bucket: ${{ secrets.CODESIGN_S3_BUCKET }}
@@ -125,7 +125,7 @@ jobs:
 
       - name: Codesign and Notarize
         id: codesign
-        uses: block/apple-codesign-action@v1.1.0
+        uses: block/apple-codesign-action@b7b5d37c9a7c4b2e47ec8d095002efebd66ab8dd # v1.1.1
         with:
           osx-codesign-role: ${{ secrets.OSX_CODESIGN_ROLE }}
           codesign-s3-bucket: ${{ secrets.CODESIGN_S3_BUCKET }}
@@ -178,7 +178,7 @@ jobs:
 
       - name: Codesign and Notarize
         id: codesign
-        uses: block/apple-codesign-action@v1.1.0
+        uses: block/apple-codesign-action@b7b5d37c9a7c4b2e47ec8d095002efebd66ab8dd # v1.1.1
         with:
           osx-codesign-role: ${{ secrets.OSX_CODESIGN_ROLE }}
           codesign-s3-bucket: ${{ secrets.CODESIGN_S3_BUCKET }}
