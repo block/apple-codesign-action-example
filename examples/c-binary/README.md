@@ -8,11 +8,12 @@ Minimal C program packaged as a macOS `.app` bundle for testing `apple-codesign-
 make
 ```
 
-This produces `out/CExample.app` — a universal (arm64 + x86_64) binary wrapped in a minimal app bundle.
+This produces `out/CExample.app` for arm64 and x86_64.
 
 ## Structure
 
-The `.app` bundle is assembled manually with just the required pieces:
-
 - `Contents/MacOS/c-example` — the compiled universal binary
+- `Contents/MacOS/helper` — a copy signed with the default entitlements
 - `Contents/Info.plist` — bundle metadata
+
+CI checks both architectures. Only the main app gets permission to read files the user selects.
